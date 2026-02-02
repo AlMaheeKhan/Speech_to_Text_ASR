@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# HuggingFace cache / models
+.cache/
+hf_cache/
+models/
+*.bin
+*.pt
+*.ckpt
+*.safetensors
+
+# OS / editor
+.DS_Store
+.vscode/
+
+# Docker
+*.log

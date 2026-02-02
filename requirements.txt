@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+transformers
+librosa
+python-multipart
+pydantic-settings
+numpy<2
